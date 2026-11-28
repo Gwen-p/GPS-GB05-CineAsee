@@ -22,11 +22,11 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Compilar los 5 microservicios Java
+      - name: Compilar los 5 microservicios Java y copiar dependencias
         run: |
           for dir in componente1-cartelera componente2-reservas componente3-usuarios componente4-analitica componente5-gateway; do
             echo "Compilando $dir..."
-            mvn -B -f "$dir/pom.xml" test-compile
+            mvn -B -f "$dir/pom.xml" test-compile dependency:copy-dependencies
           done
 
       - name: Análisis SonarCloud
