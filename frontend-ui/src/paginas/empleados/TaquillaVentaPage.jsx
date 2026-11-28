@@ -354,7 +354,7 @@ export default function TaquillaPage() {
                   max={MAX_ENTRADAS}
                   className="admin-input"
                   value={cantidad}
-                  onChange={(e) => cambiarCantidad(parseInt(e.target.value, 10) || 1)}
+                  onChange={(e) => cambiarCantidad(Number.parseInt(e.target.value, 10) || 1)}
                   disabled={reserva !== null}
                 />
               </div>
