@@ -22,7 +22,9 @@ function deviceId() {
     }
     return id;
   } catch {
-    return `web-${Date.now()}-${Math.random().toString(16).slice(2)}`;
+    const randomValues = new Uint32Array(2);
+    crypto.getRandomValues(randomValues);
+    return `web-${Date.now()}-${randomValues[0].toString(16)}${randomValues[1].toString(16)}`;
   }
 }
 
