@@ -71,7 +71,7 @@ export default function ValidacionQRPage() {
 
   function handleSubmit(e) {
     e.preventDefault();
-    validar(codigo);
+    void validar(codigo);
   }
 
   return (
