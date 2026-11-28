@@ -29,7 +29,7 @@ import CampoFecha from '../../components/CampoFecha';
    ========================================================= */
 
 const MAX_ENTRADAS = 10;
-const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const EMAIL_REGEX = /^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/;
 
 export default function TaquillaPage() {
   const { user, tokenUsuario } = useAuth();
