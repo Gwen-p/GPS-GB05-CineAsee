@@ -226,7 +226,7 @@ export default function AdminSolicitudesPage() {
             justifyContent: 'center',
             zIndex: 1000,
             padding: '20px',
-          }} onClick={() => setModalAsignar(false)}>
+          }}>
             <div style={{
               background: 'white',
               borderRadius: 'var(--radius-lg)',
@@ -234,7 +234,7 @@ export default function AdminSolicitudesPage() {
               width: '100%',
               padding: '28px',
               boxShadow: 'var(--shadow-lg)',
-            }} onClick={(e) => e.stopPropagation()}>
+            }}>
               <h2 style={{ fontSize: '1.3rem', color: 'var(--burgundy)', margin: '0 0 8px' }}>
                 Asignar Rol por ID de Usuario
               </h2>
